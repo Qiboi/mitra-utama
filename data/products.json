@@ -1,0 +1,71 @@
+[
+  {
+    "slug": "bahan-dasar-struktur",
+    "name": "Bahan Dasar & Struktur",
+    "tagline": "Fondasi setiap bangunan, stok selalu tersedia",
+    "icon": "trowel",
+    "featured": true,
+    "items": [
+      { "name": "Semen (berbagai merek)", "unit": "per sak 40kg" },
+      { "name": "Pasir cor & pasir pasang", "unit": "per kubik" },
+      { "name": "Kerikil / split", "unit": "per kubik" },
+      { "name": "Batu bata & batako", "unit": "per biji / per m2" },
+      { "name": "Besi beton (polos & ulir)", "unit": "per batang, semua diameter" }
+    ]
+  },
+  {
+    "slug": "cat-finishing",
+    "name": "Cat & Finishing",
+    "tagline": "Rapikan tampilan akhir bangunan Anda",
+    "icon": "paint-can",
+    "items": [
+      { "name": "Cat tembok interior & eksterior", "unit": "per kaleng" },
+      { "name": "Cat kayu & besi", "unit": "per kaleng" },
+      { "name": "Plamir & dempul", "unit": "per kg" },
+      { "name": "Kuas & roller", "unit": "per pcs / set" }
+    ]
+  },
+  {
+    "slug": "pipa-sanitasi",
+    "name": "Pipa & Sanitasi",
+    "tagline": "Sistem air bersih hingga sanitasi rumah",
+    "icon": "pipe",
+    "items": [
+      { "name": "Pipa PVC (berbagai ukuran)", "unit": "per batang" },
+      { "name": "Kran & fitting", "unit": "per pcs" },
+      { "name": "Closet & wastafel", "unit": "per unit" }
+    ]
+  },
+  {
+    "slug": "atap-rangka",
+    "name": "Atap & Rangka",
+    "tagline": "Pelindung utama dari terik dan hujan",
+    "icon": "roof",
+    "items": [
+      { "name": "Seng / atap metal", "unit": "per lembar" },
+      { "name": "Genteng", "unit": "per biji" },
+      { "name": "Rangka baja ringan", "unit": "per batang" }
+    ]
+  },
+  {
+    "slug": "alat-perkakas",
+    "name": "Alat & Perkakas",
+    "tagline": "Perlengkapan wajib tukang dan proyek Anda",
+    "icon": "wrench",
+    "items": [
+      { "name": "Perkakas tangan (palu, gergaji, dll.)", "unit": "per pcs" },
+      { "name": "Paku, sekrup & baut", "unit": "per kg / per pcs" }
+    ]
+  },
+  {
+    "slug": "listrik-elektrikal",
+    "name": "Listrik & Elektrikal",
+    "tagline": "Instalasi listrik rumah dan bangunan",
+    "icon": "bolt",
+    "items": [
+      { "name": "Kabel listrik", "unit": "per meter / per roll" },
+      { "name": "Saklar & stop kontak", "unit": "per pcs" },
+      { "name": "Lampu", "unit": "per pcs" }
+    ]
+  }
+]
