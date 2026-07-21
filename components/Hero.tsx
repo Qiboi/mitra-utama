@@ -11,7 +11,6 @@ export default function Hero() {
     <section className="relative overflow-hidden bg-krem pt-28 pb-16 sm:pt-32 sm:pb-24">
       {/* tekstur bata halus di background */}
       <BrickTexture />
-
       <div className="relative mx-auto grid max-w-6xl grid-cols-1 items-center gap-12 px-6 lg:grid-cols-2">
         <div>
           <p className="font-display text-sm font-bold uppercase tracking-[0.2em] text-oranye">
@@ -31,6 +30,7 @@ export default function Hero() {
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+            
             <a
               href={waLink}
               target="_blank"
@@ -49,7 +49,18 @@ export default function Hero() {
         </div>
 
         <div className="relative flex justify-center lg:justify-end">
-          <MaterialStackIllustration />
+          <div className="relative w-full max-w-md overflow-hidden border-4 border-arang shadow-xl">
+            <img
+              src="/images/toko-mitra-utama.png"
+              alt="Tampak depan Toko Mitra Utama, Jln Raya Mangga Dua, Ternate"
+              className="h-72 w-full object-cover sm:h-80 lg:h-96"
+            />
+            <div className="absolute inset-x-0 bottom-0 bg-arang/85 px-4 py-2.5">
+              <p className="font-display text-xs font-bold uppercase tracking-wide text-krem">
+                Jln Raya Mangga Dua &middot; depan Kantor Taspen
+              </p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -74,43 +85,6 @@ function BrickTexture() {
         </pattern>
       </defs>
       <rect width="100%" height="100%" fill="url(#brick)" />
-    </svg>
-  );
-}
-
-function MaterialStackIllustration() {
-  return (
-    <svg
-      viewBox="0 0 420 380"
-      className="h-auto w-full max-w-md"
-      role="img"
-      aria-label="Ilustrasi tumpukan bahan bangunan: bata, seng, dan besi beton"
-    >
-      {/* seng bergelombang di belakang */}
-      <path
-        d="M40 120 q15-20 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 v140 H40 Z"
-        fill="var(--color-abu-card)"
-        stroke="var(--color-arang)"
-        strokeWidth="2"
-      />
-
-      {/* tumpukan bata */}
-      <g stroke="var(--color-arang)" strokeWidth="2">
-        <rect x="60" y="230" width="70" height="34" fill="var(--color-oranye)" />
-        <rect x="130" y="230" width="70" height="34" fill="var(--color-oranye)" opacity="0.85" />
-        <rect x="95" y="264" width="70" height="34" fill="var(--color-oranye)" opacity="0.7" />
-        <rect x="165" y="264" width="70" height="34" fill="var(--color-oranye)" opacity="0.85" />
-      </g>
-
-      {/* besi beton diagonal */}
-      <g stroke="var(--color-arang)" strokeWidth="4" strokeLinecap="round">
-        <line x1="240" y1="320" x2="380" y2="120" />
-        <line x1="265" y1="320" x2="400" y2="130" />
-        <line x1="290" y1="320" x2="360" y2="220" />
-      </g>
-
-      {/* garis tanah */}
-      <line x1="20" y1="320" x2="400" y2="320" stroke="var(--color-arang)" strokeWidth="2" />
     </svg>
   );
 }

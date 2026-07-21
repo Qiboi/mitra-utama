@@ -5,7 +5,7 @@ const points = [
   },
   {
     title: "Dilayani Seperti Keluarga",
-    desc: "Toko ini dijalankan turun-temurun dengan prinsip kekeluargaan — setiap pelanggan kami layani dan bantu carikan solusi terbaik, bukan sekadar transaksi jual-beli.",
+    desc: "Toko ini dijalankan turun-temurun dengan prinsip kekeluargaan, setiap pelanggan kami layani dan bantu carikan solusi terbaik, bukan sekadar transaksi jual-beli.",
   },
   {
     title: "Respons Cepat via WhatsApp",

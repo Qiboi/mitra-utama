@@ -10,9 +10,17 @@ export default function Nav() {
   return (
     <header className="fixed top-0 z-50 w-full border-b border-arang/10 bg-krem/90 backdrop-blur">
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <a href="#" className="font-display text-xl font-extrabold uppercase tracking-wide text-arang">
-          Mitra Utama
+        <a href="#" className="flex items-center gap-2.5">
+          <img
+            src="/images/logo-mitra-utama.png"
+            alt="Logo Toko Mitra Utama"
+            className="h-9 w-9 sm:h-10 sm:w-10"
+          />
+          <span className="font-display text-xl font-extrabold uppercase tracking-wide text-arang">
+            Mitra Utama
+          </span>
         </a>
+
         <a
           href={waLink}
           target="_blank"

@@ -12,11 +12,18 @@ export default function Footer() {
       <PucuakRebuangMotif />
 
       <div className="mx-auto mt-8 flex max-w-6xl flex-col gap-8 sm:flex-row sm:justify-between">
-        <div>
-          <p className="font-display text-2xl font-extrabold uppercase tracking-wide">
-            Toko Mitra Utama
-          </p>
-          <p className="mt-2 max-w-sm text-sm text-krem/70">{storeData.address}</p>
+        <div className="flex items-start gap-3">
+          <img
+            src="/images/logo-mitra-utama.png"
+            alt="Logo Toko Mitra Utama"
+            className="h-12 w-12 shrink-0"
+          />
+          <div>
+            <p className="font-display text-2xl font-extrabold uppercase tracking-wide">
+              Toko Mitra Utama
+            </p>
+            <p className="mt-2 max-w-sm text-sm text-krem/70">{storeData.address}</p>
+          </div>
         </div>
 
         <div className="flex flex-col gap-2 text-sm sm:items-end">
