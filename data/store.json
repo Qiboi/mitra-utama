@@ -1,11 +1,13 @@
 {
   "name": "Toko Mitra Utama",
   "address": "Jln Raya Mangga Dua, Ternate (depan Kantor Taspen), Maluku Utara",
-  "whatsapp": "6281245269564",
-  "whatsappDisplay": "0812-4526-9564",
+  "whatsapp": "6281341717158",
+  "whatsappDisplay": "0813-4171-7158",
   "mapsEmbedQuery": "Toko Mitra Utama Mangga Dua Ternate",
   "hours": [
-    { "day": "Senin – Sabtu", "time": "07.30 – 17.30" },
-    { "day": "Minggu", "time": "08.00 – 14.00" }
-  ]
+  {
+    "day": "Setiap Hari",
+    "time": "08.00 – 18.00"
+  }
+]
 }
