@@ -6,23 +6,2298 @@
     "icon": "trowel",
     "featured": true,
     "items": [
-      { "name": "Semen (berbagai merek)", "unit": "per sak 40kg" },
-      { "name": "Pasir cor & pasir pasang", "unit": "per kubik" },
-      { "name": "Kerikil / split", "unit": "per kubik" },
-      { "name": "Batu bata & batako", "unit": "per biji / per m2" },
-      { "name": "Besi beton (polos & ulir)", "unit": "per batang, semua diameter" }
+      {
+        "name": "Semen Conch",
+        "unit": "per sak"
+      },
+      {
+        "name": "Semen Tonasa",
+        "unit": "per sak"
+      },
+      {
+        "name": "Semen Eceran",
+        "unit": "per kg"
+      },
+      {
+        "name": "Semen Putih",
+        "unit": "per sak 40 kg / per kg"
+      },
+      {
+        "name": "Cornice",
+        "unit": "per sak 20 kg / per kg"
+      },
+      {
+        "name": "Calcium",
+        "unit": "per sak 40 kg / per kg"
+      },
+      {
+        "name": "Casting",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Semen Nadsu Pengsoot",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Kaca Blok",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Pasir cor & pasir pasang",
+        "unit": "per kubik"
+      },
+      {
+        "name": "Kerikil / split",
+        "unit": "per kubik"
+      },
+      {
+        "name": "Batu bata & batako",
+        "unit": "per biji / per m2"
+      },
+      {
+        "name": "Besi beton (polos & ulir)",
+        "unit": "per batang, semua diameter"
+      },
+      {
+        "name": "Tripleks",
+        "unit": "per lembar (tebal 3 mm, 4 mm, 5 mm, 1 cm, 1,5 cm, 2 cm)"
+      },
+      {
+        "name": "Melamin Board",
+        "unit": "per lembar (tebal 3 mm)"
+      },
+      {
+        "name": "Alm Jeruk",
+        "unit": "per lembar"
+      },
+      {
+        "name": "Ger Pintu",
+        "unit": "per pcs"
+      }
     ]
   },
   {
-    "slug": "cat-finishing",
-    "name": "Cat & Finishing",
-    "tagline": "Rapikan tampilan akhir bangunan Anda",
+    "slug": "keramik-60x60",
+    "name": "Keramik 60x60",
+    "tagline": "Motif lantai ukuran 60x60, pilihan lengkap",
+    "icon": "tile",
+    "items": [
+      {
+        "name": "Alice 6080 Coklat WS",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Alice X JAT23",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Alice 6080 W14 Coklat",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Alice 6B6066",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Alice 6B6606",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress XD 618",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress XD 616",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress HK 0606 Maroon",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress HK 6708",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress Sy 6006",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "City Gress Ruby Beige",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "City Gress Pulati Black",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Jetri Black Super",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Vaganza Pcc Bima (114)",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Luana KM 6602 A (Putih)",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Mustika Blanco White",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "MGM 19",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Fico Gress FC 60117",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "House Ep 6007 White",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "JTS Yalva Wood Brown",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "JTS Nikkei Milk Cream",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "JTS Maluku Wood Brown",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "JTS Riga Teak Wallnut",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "JTS Oracle Late",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "JTS Oracle Cinnamon",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress HK 6200 (Hitam)",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress HK 620",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Indostone Magma Smoke 002",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Grosetto Atgl 6001",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Grosetto Atgl 6002",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Micogreees GST 6011",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Trusx Silk Clasic",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Jupiter 6001 White",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Jupiter Creamy White",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "JTS Serayu Wood Brown",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress SK 603",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress SK 6816",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress SK 6811",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress HK 6810",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress HK 6709",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress SK 170",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Keramik 6060 Ceranosa Hitam Polos",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Aurora Harmoni Blue",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Aurora Hira Gold",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Aurora Harold White",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "JTS Rambai Grey",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "JTS Malino Grey",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Aurora Holden Black 117",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Alice 6144",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Alice 6006",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Alice S 6004",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress CY 6005",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress In 1002",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress M 001",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Jetri 6800",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress CY 6000",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Alice S 652",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Alice S 6008",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress Hq 6000",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Top Gress Ivory",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Rixo Cream Polos",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Aurora Harmony Blue",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Aurora Heary Might",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Aurora Harvey Black",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Aurora Horse Black",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Aurora Crema",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Jupiter Statario 655",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Jupiter Neggio Darada",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Jupiter Sario Azul",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Valerio Cream Polos",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Aman Paste White",
+        "unit": "per dus (60x60)"
+      },
+      {
+        "name": "Habitat Filippo",
+        "unit": "per dus (60x60, isi 3 pcs)"
+      },
+      {
+        "name": "Habitat Gaudi",
+        "unit": "per dus (60x60, isi 3 pcs)"
+      },
+      {
+        "name": "Habitat Angelo",
+        "unit": "per dus (60x60, isi 3 pcs)"
+      },
+      {
+        "name": "Mustika Blanco White",
+        "unit": "per dus (60x60, isi 3 pcs)"
+      },
+      {
+        "name": "Snow White",
+        "unit": "per dus (60x60, isi 3 pcs)"
+      }
+    ]
+  },
+  {
+    "slug": "keramik-50x50",
+    "name": "Keramik 50x50",
+    "tagline": "Pilihan motif lantai ukuran 50x50",
+    "icon": "tile",
+    "items": [
+      {
+        "name": "Milan Woodline Pine",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Woodline Oak",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Woodline NTR",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Woodline ALD",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Torino Mocha",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Torino MCC",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Torino BSC",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Alexa Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Alexa L GRG",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Stuart Brown",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Gibson Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Gibson L GRG",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Gibson Brown",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Stuart L BRN",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Perth Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Perth L GRG",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Teraso L Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Teraso L Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Rhodas Brown",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Rhodas Bone",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Massarosa",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Leon Brown",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Leon Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Night Coral",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "MilanDaino Dggft",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Day Coral",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Fender L Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Versillia Greyv",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Sully L Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Belle Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Belle L Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Belle L Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Belle Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Africa Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Africa L Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Seville Cicnco",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Sevile",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Opera Brown Decor",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Opera Brown",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Omnia Brown",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Omnia Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Gaudi",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Winterday Light",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Frothy Deco Center",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Monochrome",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Burlywood",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Habitat Benoit BLM",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Hercules Papua L Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Hercules Papua L Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Hercules Toraja L Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Hercules Newton L Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Hercules B500 (Hitam)",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Hercules R500 (Putih)",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Hercules Whiteney L Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "UN Minnesota Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "UM Minnesota Brown",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "UN Madison White",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "UM Belfast Cream",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "UN Zenith (Hitam)",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Hercules Whiteney L Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Hercules Toraja L Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Elio",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Elvamo",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Jupiter SSI Putih",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Hercules Stevens L Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Emilio",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Certa Nero",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Jimbaran Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Canggu Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Benoa Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Benoa Brown",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Sanur Brown",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Lovina Blue",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Morella Gold",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Nambo Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Larity Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "Milan Silver Beige",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Orchid Black",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Ampera Blue",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Karimun Grey",
+        "unit": "per dus (50x50)"
+      },
+      {
+        "name": "JTS Benoa Green",
+        "unit": "per dus (50x50)"
+      }
+    ]
+  },
+  {
+    "slug": "keramik-40x40",
+    "name": "Keramik 40x40",
+    "tagline": "Pilihan motif lantai ukuran 40x40",
+    "icon": "tile",
+    "items": [
+      {
+        "name": "Arwana 7755 CM",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 7711 BG",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 711 CR",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 7755 GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 7711 Blue",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Aucland GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Aucland BN",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Anskara BN",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Gardenia GN",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Gardenia GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Gardenia BL",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Kairo GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 4660 WP (Putih)",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 4693 BK (Hitam)",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 4988 DGY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 9999 BG",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 9999 GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 8822 CM",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 99969 GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 99919 GY, CM",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 99969 CM",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 99939 CM",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 99919 CM",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 8877 BG",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 8855 BG",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 8833 CM",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 8855 GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 8833 GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 7711 PK",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 7755 BG",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 7799 CM",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 7799 Beige",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 7711 Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 1813 GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana ZaraGoza BN",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana ZaraGoza GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Sahara GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Sahara GN",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Sahara Blue",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Angkara GY, BN",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Dublin GY",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Dublin BN, BG",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Madrid BG",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Mahakam Wood Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Mahakam Wood Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Maluku Wood Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Maluku Wood Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Karakatau Stone Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Karakatau Stone Black",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Karakatau Stone Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Atlanta Cream",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Atlanta Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Martapura Wood Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Mataram Wood Cream",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Malabar Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Kiliwung Wood Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Arjuna Stone Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Sambas Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Tambora Stone Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Bromo Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Galunggung Stone Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Kelud Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Casabella Bergamo Girigio",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Casabella Bergamo Beige",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Mulia Tile Sanjose Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Hercules B400 (Hitam)",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Grand Luxor Marvel Cream",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Barito Wood Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Java Wood Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Kampar Wood Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Muria Cream",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 1839 BN",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Kapuas Wood Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Garara White",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana Dubun Beige",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 9999 Black",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 99959 Grey, Cream",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 8822 Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Casabella Casta Beige",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Casabella Crypton",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Bergano Jasmine Cream",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 99929 Ku",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Arwana 99979 Cream, Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Milan Palladio Mst Grey, Brown",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Ijen Dark Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "JTS Clio",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Milan Certa Miro",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Milan Terios White",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Milan Ciello Cream",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Milan Juve D Beige, Juve, Dark Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Milan Vario Green",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter Briliant White",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Accura Laurent Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter N Manbella White",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter N Angola Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter N Alena Beige",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter N Austia Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Milan Certa Bianca Putih",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Milan Juve D Juve",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter Alen Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter Orlandu Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter Ellise Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter Camelai Blue",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter Camelai Grey",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter Alena Blue",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter Angola Beige",
+        "unit": "per dus (40x40)"
+      },
+      {
+        "name": "Jupiter Ellise Gold",
+        "unit": "per dus (40x40)"
+      }
+    ]
+  },
+  {
+    "slug": "keramik-30x60-25x50",
+    "name": "Keramik 30x60 & 25x50",
+    "tagline": "Motif keramik dinding dan dekor",
+    "icon": "tile",
+    "items": [
+      {
+        "name": "Habitat Filippo",
+        "unit": "per dus (30x60, isi 6 pcs)"
+      },
+      {
+        "name": "Habitat Filippo Decco",
+        "unit": "per dus (30x60, isi 6 pcs)"
+      },
+      {
+        "name": "Habitat Visconti",
+        "unit": "per dus (30x60, isi 6 pcs)"
+      },
+      {
+        "name": "Habitat Visconti Decco",
+        "unit": "per dus (30x60, isi 6 pcs)"
+      },
+      {
+        "name": "Habitat Perozzi",
+        "unit": "per dus (30x60, isi 6 pcs)"
+      },
+      {
+        "name": "Habitat Perozzi Deco",
+        "unit": "per dus (30x60, isi 6 pcs)"
+      },
+      {
+        "name": "Habitat Angelo B",
+        "unit": "per dus (30x60, isi 6 pcs)"
+      },
+      {
+        "name": "Habitat Angelo NTR",
+        "unit": "per dus (30x60, isi 6 pcs)"
+      },
+      {
+        "name": "Habitat Gaudi",
+        "unit": "per dus (30x60, isi 6 pcs)"
+      },
+      {
+        "name": "Habitat Biella Caarry",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Beacon Verdef",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Pietra Dark",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Beaver Mocca",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Clarity Beige",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Clarity Grey",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Clarity White",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Piano BNC",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Piano Nero",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Clairmont L Grey",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Clairmont D Grey",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Tresse Dark",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Striscia Dark",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Striscia Basic",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Striscia L Green",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Indigo Nautiga",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Tosca Oasis",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Yellow Sunkist",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Green Matcha",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Purple Taro",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Blue Aqua",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Fabric Line Brown",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Beacon Basic",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Beacon Decor",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Beacon Cream",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Bieila Ebony",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Biella Gold",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Auilo L Beige",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Auilo Beige",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Fabrik L Grey",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Fabrik L Brown",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Fabrik Brown",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Maurice GLM",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "Habitat Maurice Classy",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "UN Octagon Plaza Cocho",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "UN Unicorn Grey",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "UN Nelson Beige",
+        "unit": "per dus (25x50)"
+      },
+      {
+        "name": "UN Honeywell WT",
+        "unit": "per dus (25x50)"
+      }
+    ]
+  },
+  {
+    "slug": "keramik-ukuran-kecil",
+    "name": "Keramik 25x25, 20x40, 20x25 & 20x20",
+    "tagline": "Keramik ukuran kecil untuk kamar mandi dan area basah",
+    "icon": "tile",
+    "items": [
+      {
+        "name": "JTS Dompu Stone Brown",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Dompu Stone Mix",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Dompu Stone Grey",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Mengwi Stone Brown",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Mengwi Terracota",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Mengwi Wood Brown",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Mengwi Mix Grey",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Rinjani Brown",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Rinjani Grey",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Asahan Wood Brown",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Wilis Brown",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "JTS Tobelo Wood Brown / Cream / Grey",
+        "unit": "per dus (20x40, isi 12 pcs)"
+      },
+      {
+        "name": "Mulia Candy Green",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Mulia Tile Casta Beige",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Mulia Casta Pink",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Mulia Casta Blue",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Arwana 2371 Blue",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Arwana 2371 PK",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Arwana 2371 LG",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Asia Tile Welco Blue",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Asia Tile Welco Green",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Grano Royal Pico Blue",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Pegasus Tiles 2596 66 IT",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Pegasus Tiles 2595 66 JR",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Pegasus Tiles 23413 66 IG",
+        "unit": "per dus (20x20)"
+      },
+      {
+        "name": "Asia Tile Zola Brown",
+        "unit": "per dus (20x25)"
+      },
+      {
+        "name": "Arwana 2323 Beige",
+        "unit": "per dus (20x25)"
+      },
+      {
+        "name": "Mulia Gressy White",
+        "unit": "per dus (20x25)"
+      },
+      {
+        "name": "Unicorn 25895 66 LG Pegasus",
+        "unit": "per dus (20x25)"
+      },
+      {
+        "name": "Unicorn 25898 66 KR",
+        "unit": "per dus (20x25)"
+      },
+      {
+        "name": "Unicorn 25893 66 LA",
+        "unit": "per dus (20x25)"
+      },
+      {
+        "name": "UN Marina Blue",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Marina Green",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Marina Grey",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Marina Beige",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Onyx Blue",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Onyx WP",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Onyx BN",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Acacia BL",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Acacia PK",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Opal GN",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Opal PK",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25011 CM",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25011 PK",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25012 CM",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25012 CY",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25031 GN",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25031 PK",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25031 BG",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Lotus GN",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Lotus BG",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Parisiain GY",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Parisian GN",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Parisian BL",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Victoria BG",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Victoria PK",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Emeral Grey",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Emeral Blue",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Lavender Grey",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Lavender Beige",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Lavender Green",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Luxor Beige",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Richwood Grey, Beige",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Quebel Grey,Beige,Blue",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "Accura Melsore Biangko",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "Alexa Greyish (Xenia)",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "Xenia Avona Yelois",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Florenza Blue",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Lorenza Vio",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Hudson White",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Starwood Brown",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Whistler Grey",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Marigold White, Beige",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25575 LG",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25575 PK",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25575 BG",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25523 LB",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25523 BG",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25514 LB",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25514 Grey",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25514 PK",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25525 LGY",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN 25525 BN",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Midori PK",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Midori BG",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Midori GN",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Midori BL",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Nobu BG",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Nobu GY",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Osaka GN",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "Casabella Beige",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "Casabella Blue",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Nigita Beige, Grey",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Sappora Green, Beige, PK",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Takara Grey, Blue",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Siera Grey, Beige",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Amaya Grey",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Hiro White",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Venus Grey",
+        "unit": "per dus (25x25)"
+      },
+      {
+        "name": "UN Azumi Blue",
+        "unit": "per dus (25x25)"
+      }
+    ]
+  },
+  {
+    "slug": "cat-tembok",
+    "name": "Cat Tembok & Eksterior",
+    "tagline": "Warna tahan lama untuk dinding dalam dan luar",
     "icon": "paint-can",
     "items": [
-      { "name": "Cat tembok interior & eksterior", "unit": "per kaleng" },
-      { "name": "Cat kayu & besi", "unit": "per kaleng" },
-      { "name": "Plamir & dempul", "unit": "per kg" },
-      { "name": "Kuas & roller", "unit": "per pcs / set" }
+      {
+        "name": "Avian Aries Gold",
+        "unit": "per kemasan (4,5 kg)"
+      },
+      {
+        "name": "Avian Aries Biasa",
+        "unit": "per kemasan (5 kg, 20 kg)"
+      },
+      {
+        "name": "Avian Avitex Wizz",
+        "unit": "per kemasan (1 kg)"
+      },
+      {
+        "name": "Avian Platone",
+        "unit": "per kemasan (0,85 liter)"
+      },
+      {
+        "name": "Matex",
+        "unit": "per kemasan (1 kg, 4,5 kg, 20 kg)"
+      },
+      {
+        "name": "Komilex",
+        "unit": "per kemasan (4,5 kg, 18 kg, 20 kg)"
+      },
+      {
+        "name": "Komilex Warna Khusus (No. 1115, 1128, 1674, 1677, 1676, 1629)",
+        "unit": "per kemasan (4,5 kg, 18 kg, 20 kg)"
+      },
+      {
+        "name": "Elastex 3in1 Standar",
+        "unit": "per kemasan (1 kg, 4 kg, 20 kg)"
+      },
+      {
+        "name": "Elastex 3in1 Sashay Red",
+        "unit": "per kemasan (1 kg, 4 kg)"
+      },
+      {
+        "name": "Alkali Exterior 5100 (Putih)",
+        "unit": "per kemasan (2,5 liter, 20 liter)"
+      },
+      {
+        "name": "Alkali 5400",
+        "unit": "per kemasan (2,5 liter, 20 liter)"
+      },
+      {
+        "name": "Alkali 3in1 Interior & Eksterior (Abu-Abu Muda)",
+        "unit": "per kemasan (2,5 liter, 20 liter)"
+      },
+      {
+        "name": "Weatherbond Brilliant White",
+        "unit": "per kemasan (2,5 liter, 20 liter)"
+      },
+      {
+        "name": "Spotless Brilliant White",
+        "unit": "per kemasan (2,5 liter, 20 liter)"
+      },
+      {
+        "name": "Dulux Catylac",
+        "unit": "per kemasan (5 kg)"
+      },
+      {
+        "name": "Dulux Catylac Alkali",
+        "unit": "per kemasan (4 kg)"
+      },
+      {
+        "name": "Dulux Weathershield Eksterior Brilliant White",
+        "unit": "per kemasan (2,5 liter)"
+      },
+      {
+        "name": "Dulux Weathershield Eksterior Warna",
+        "unit": "per kemasan (2,5 liter)"
+      },
+      {
+        "name": "Dulux Pentalite Interior Brilliant White",
+        "unit": "per kemasan (2,5 liter)"
+      },
+      {
+        "name": "Dulux Alkali Interior",
+        "unit": "per kemasan (2,5 liter)"
+      },
+      {
+        "name": "Dulux Alkali Eksterior",
+        "unit": "per kemasan (2,5 liter)"
+      },
+      {
+        "name": "Dulux Glotex",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Mowilex",
+        "unit": "per kemasan (1 liter)"
+      },
+      {
+        "name": "Altex Cat Tembok",
+        "unit": "per kemasan (1 kg)"
+      },
+      {
+        "name": "Altex Alkas",
+        "unit": "per kemasan (2,5 liter)"
+      },
+      {
+        "name": "Cat Yoko",
+        "unit": "per kemasan (4 kg)"
+      }
+    ]
+  },
+  {
+    "slug": "cat-kayu-besi-duco",
+    "name": "Cat Kayu, Besi & Duco",
+    "tagline": "Cat sintetik, duco, metalik, dan cat semprot",
+    "icon": "paint-can",
+    "items": [
+      {
+        "name": "Avian Cat Kayu & Besi",
+        "unit": "per kemasan (100 cc, 200 cc, 0,45 liter, 0,9 liter)"
+      },
+      {
+        "name": "Avian Hammertone",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Cat Aluminium Perak / Brown Emas",
+        "unit": "per kemasan (100 cc, 200 cc, 0,45 liter, 0,75 liter)"
+      },
+      {
+        "name": "Altex Cat Sintetik (Besi & Kayu)",
+        "unit": "per kemasan (1 kg)"
+      },
+      {
+        "name": "Suzuka Standar",
+        "unit": "per kemasan (200 cc)"
+      },
+      {
+        "name": "Suzuka Solid / Standar",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Suzuka Metalik / Candytone",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Suzuka Sparkle / Starlight",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Suzuka Clear",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Nippe Standar",
+        "unit": "per kemasan (200 cc, 1 liter)"
+      },
+      {
+        "name": "Nippe Merah",
+        "unit": "per kemasan (200 cc, 1 liter)"
+      },
+      {
+        "name": "Nippe Metalik",
+        "unit": "per kemasan (200 cc, 1 liter)"
+      },
+      {
+        "name": "Nippe Clear",
+        "unit": "per kemasan (200 cc, 1 liter)"
+      },
+      {
+        "name": "Nippon Clear",
+        "unit": "per kemasan (200 cc, 1 liter)"
+      },
+      {
+        "name": "Acclose Solid Standar",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Acclose Solid Khusus",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Acclose Solid Special",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Acclose Metalik Standar",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Acclose Metalik Khusus",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Acclose Scotlite / DLS / Stabilo",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Acclose Wrought Iron Gold / Tembaga",
+        "unit": "per kemasan (200 cc)"
+      },
+      {
+        "name": "Acclose Super Max",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Acclose Super Clear",
+        "unit": "per kemasan (200 cc, 1 liter)"
+      },
+      {
+        "name": "Acclose Cat Kembang",
+        "unit": "per kemasan (0,8 kg)"
+      },
+      {
+        "name": "Danagloss Warna Standar",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Danagloss Merah",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Danagloss NC Clear",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Danagloss Uni Clear",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Autogloss Clear",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Pilox Basic / Biasa",
+        "unit": "per kemasan (300 cc)"
+      },
+      {
+        "name": "Pilox Autolux",
+        "unit": "per kemasan (300 cc)"
+      },
+      {
+        "name": "Cat Glovin",
+        "unit": "per kemasan"
+      }
+    ]
+  },
+  {
+    "slug": "waterproofing-epoxy-cat-khusus",
+    "name": "Waterproofing, Epoxy & Cat Khusus",
+    "tagline": "Pelapis anti bocor, epoxy, dan cat untuk kebutuhan khusus",
+    "icon": "paint-can",
+    "items": [
+      {
+        "name": "Avian No Drop",
+        "unit": "per kemasan (1 kg, 4 kg, 20 kg)"
+      },
+      {
+        "name": "Avian No Drop Basic",
+        "unit": "per kemasan (1 kg, 4 kg, 20 kg)"
+      },
+      {
+        "name": "No Drop Kolam Ikan",
+        "unit": "per kemasan (1 kg)"
+      },
+      {
+        "name": "No Drop Anti Panas",
+        "unit": "per kemasan (0,8 liter)"
+      },
+      {
+        "name": "Kain No Drop",
+        "unit": "per pcs"
+      },
+      {
+        "name": "No Lumut Thinner Solvent",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "No Lumut Water",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Flinkote",
+        "unit": "per kemasan (1 kg)"
+      },
+      {
+        "name": "Chasis Black",
+        "unit": "per kemasan (1 liter)"
+      },
+      {
+        "name": "Admiral Antifouling",
+        "unit": "per kemasan (1 kg, 5 kg)"
+      },
+      {
+        "name": "Cat Rootline / Jalan",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Epoxy Avian",
+        "unit": "per kemasan (350 g, 1,6 kg)"
+      },
+      {
+        "name": "Epoxy Suzuka",
+        "unit": "per kemasan (1 liter)"
+      },
+      {
+        "name": "Epoxy Nippe",
+        "unit": "per kemasan (1 liter)"
+      },
+      {
+        "name": "Epoxy Autolux",
+        "unit": "per kemasan (1,2 kg)"
+      },
+      {
+        "name": "Epoxy Acclose",
+        "unit": "per kemasan (250 g, 1 liter)"
+      },
+      {
+        "name": "Vip Remover",
+        "unit": "per kemasan (250 g, 1 kg)"
+      }
+    ]
+  },
+  {
+    "slug": "politur-melamin-kayu",
+    "name": "Politur, Melamin & Pernis Kayu",
+    "tagline": "Finishing kayu agar awet dan tampil rapi",
+    "icon": "paint-can",
+    "items": [
+      {
+        "name": "Politur TAN",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Politur Indian",
+        "unit": "per kemasan (0,5 liter, 1 liter)"
+      },
+      {
+        "name": "Woodstain (Campuran Air)",
+        "unit": "per kemasan (1 liter)"
+      },
+      {
+        "name": "Impra WF Jati",
+        "unit": "per kemasan (1 kg, 5 kg)"
+      },
+      {
+        "name": "Impra Melamin SS",
+        "unit": "per kemasan (1 liter, 5 liter, 20 liter)"
+      },
+      {
+        "name": "Impra Melamin Clear Gloss / Doff",
+        "unit": "per kemasan (1 liter, 5 liter, 20 liter)"
+      },
+      {
+        "name": "Impra Pewarna Kayu Warna Muda (Cocoa Brown, Yellow, Red, Walnut Brown, Red Mahony)",
+        "unit": "per kemasan (1 liter)"
+      },
+      {
+        "name": "Impra Pewarna Kayu Warna Tua (Black, Dark Brown, Dark Mahony, Tea Brown, Salak Brown)",
+        "unit": "per kemasan (1 liter)"
+      },
+      {
+        "name": "Impra Propan Fast Cat (Kayu, Tembok, Besi)",
+        "unit": "per kemasan"
+      }
+    ]
+  },
+  {
+    "slug": "plamir-dempul-meni",
+    "name": "Plamir, Dempul & Meni",
+    "tagline": "Dasar permukaan yang halus sebelum pengecatan",
+    "icon": "paint-can",
+    "items": [
+      {
+        "name": "Plamir Boyo",
+        "unit": "per kemasan (5 kg, 25 kg)"
+      },
+      {
+        "name": "Plamir Biglion",
+        "unit": "per kemasan (5 kg)"
+      },
+      {
+        "name": "Plamir Raja Indah",
+        "unit": "per kemasan (5 kg)"
+      },
+      {
+        "name": "Plamir Super",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Plamir Tembok Matex",
+        "unit": "per kemasan (1 kg, 4 kg)"
+      },
+      {
+        "name": "Plamir Tembok Altex",
+        "unit": "per kemasan (1 kg)"
+      },
+      {
+        "name": "Plamir Dempul Kayu Altex",
+        "unit": "per kemasan (1 kg, 5 kg)"
+      },
+      {
+        "name": "Meni Kayu & Besi Altex",
+        "unit": "per kemasan (1 kg, 5 kg)"
+      },
+      {
+        "name": "Meni Besi & Kayu Yoko",
+        "unit": "per kemasan (0,7 kg)"
+      },
+      {
+        "name": "Dempul Autolux",
+        "unit": "per kemasan (1 kg, 3 kg, 4 kg)"
+      },
+      {
+        "name": "Dempul Isamu + Hardener",
+        "unit": "per kemasan (0,25 kg, 1 kg)"
+      },
+      {
+        "name": "Dempul Isamu Biru (014)",
+        "unit": "per kemasan (200 cc, 1 kg)"
+      },
+      {
+        "name": "Dempul Tex Mowilex",
+        "unit": "per kemasan (1 kg)"
+      },
+      {
+        "name": "Compound Putih",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Compound Merah",
+        "unit": "per kemasan"
+      }
+    ]
+  },
+  {
+    "slug": "thinner-bahan-kimia",
+    "name": "Thinner & Bahan Kimia",
+    "tagline": "Pelarut dan bahan pendukung pengecatan serta konstruksi",
+    "icon": "paint-can",
+    "items": [
+      {
+        "name": "Thinner Cobra Merah",
+        "unit": "per kemasan (1 liter, 4 liter)"
+      },
+      {
+        "name": "Thinner Cobra Hitam",
+        "unit": "per kemasan (1 liter, 4 liter)"
+      },
+      {
+        "name": "Thinner Super A",
+        "unit": "per kemasan (0,5 liter, 0,8 liter, 4 liter)"
+      },
+      {
+        "name": "Thinner Avian A",
+        "unit": "per kemasan (0,5 liter, 1 liter, 5 liter)"
+      },
+      {
+        "name": "Thinner A (Tunggal Djaja)",
+        "unit": "per kemasan (0,5 liter)"
+      },
+      {
+        "name": "Thinner A TD (Tunggal Djaja)",
+        "unit": "per kemasan (0,8 liter)"
+      },
+      {
+        "name": "Thinner (Tunggal Djaja)",
+        "unit": "per kemasan (0,5 liter, 1 liter)"
+      },
+      {
+        "name": "Thinner PU Danagloss",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Thinner Botol",
+        "unit": "per botol"
+      },
+      {
+        "name": "Spirtus Botol",
+        "unit": "per botol"
+      },
+      {
+        "name": "Spirtus Bungkus",
+        "unit": "per bungkus"
+      },
+      {
+        "name": "HCL",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Soda Api",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Karbit",
+        "unit": "per kemasan"
+      },
+      {
+        "name": "Addition",
+        "unit": "per kemasan"
+      }
+    ]
+  },
+  {
+    "slug": "lem-epoxy",
+    "name": "Lem & Epoxy",
+    "tagline": "Perekat serbaguna untuk kayu, besi, dan bangunan",
+    "icon": "wrench",
+    "items": [
+      {
+        "name": "Lem Epoxy (Umum)",
+        "unit": "per kemasan (0,35 liter, 1,6 kg)"
+      },
+      {
+        "name": "Lem Epoxy Fox Botol",
+        "unit": "per kemasan (150 g, 1 kg)"
+      },
+      {
+        "name": "Lem Epoxy Fox Kaleng",
+        "unit": "per kemasan (70 g, 185 g, 300 g, 600 g, 2,5 kg)"
+      },
+      {
+        "name": "Lem Epoxy Fox Bungkus Orange",
+        "unit": "per kemasan (400 g, 700 g)"
+      },
+      {
+        "name": "Lem Rajawali",
+        "unit": "per kemasan (100 cc, 250 ml, 300 ml, 600 g, 2,5 kg)"
+      },
+      {
+        "name": "Lem Ehabon",
+        "unit": "per kemasan (85 ml, 0,30 liter, 0,95 liter)"
+      },
+      {
+        "name": "Lem Epoxy Pioneer / Pilipin",
+        "unit": "per kemasan (170 g, 400 g, 800 g, 1,6 kg, 5 kg)"
+      }
     ]
   },
   {
@@ -31,20 +2306,186 @@
     "tagline": "Sistem air bersih hingga sanitasi rumah",
     "icon": "pipe",
     "items": [
-      { "name": "Pipa PVC (berbagai ukuran)", "unit": "per batang" },
-      { "name": "Kran & fitting", "unit": "per pcs" },
-      { "name": "Closet & wastafel", "unit": "per unit" }
+      {
+        "name": "Pipa Quad AW",
+        "unit": "per batang (½, ¾, 1, 1¼, 1½, 2, 2½, 3, 4, 5, 6 inci)"
+      },
+      {
+        "name": "Pipa Rucika",
+        "unit": "per batang (½, ¾, 1, 3 inci)"
+      },
+      {
+        "name": "Pipa Rucika Tipe D",
+        "unit": "per batang (½, ¾, 1, 1¼, 1½, 2, 2½, 3, 4, 5, 6 inci)"
+      },
+      {
+        "name": "Pipa Winclon Abu-Abu",
+        "unit": "per batang (½, 1¼, 1½, 2, 2½, 3, 4 inci)"
+      },
+      {
+        "name": "Kran & fitting",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Closet Duduk Toto 633",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Duduk Toto 420",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Duduk Toto 422",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Duduk Toto 421",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Duduk Toto 427",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Duduk Toto 53",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Duduk Toto 660",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Duduk Meiye Motif",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Duduk Triliun Maroon",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Duduk Triliun Saphira Biru / Ivory",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Duduk Triliun Putih",
+        "unit": "per unit (set dengan tangki)"
+      },
+      {
+        "name": "Closet Jongkok Toto Putih",
+        "unit": "per unit"
+      },
+      {
+        "name": "Closet Jongkok Toto Warna (Maroon, Biru, Ivory, Pink)",
+        "unit": "per unit"
+      },
+      {
+        "name": "Closet Jongkok INA Putih",
+        "unit": "per unit"
+      },
+      {
+        "name": "Closet Jongkok INA Warna",
+        "unit": "per unit"
+      },
+      {
+        "name": "Closet Jongkok Chelsea Biru Tua",
+        "unit": "per unit"
+      },
+      {
+        "name": "Closet Jongkok Chelsea Pink",
+        "unit": "per unit"
+      },
+      {
+        "name": "Closet Jongkok Chelsea Ivory",
+        "unit": "per unit"
+      },
+      {
+        "name": "Closet Jongkok Cito Maroon",
+        "unit": "per unit"
+      },
+      {
+        "name": "Closet Jongkok Best (Biru, Pink, Putih)",
+        "unit": "per unit"
+      },
+      {
+        "name": "Wastafel Toto",
+        "unit": "per unit"
+      },
+      {
+        "name": "Wastafel Triliun",
+        "unit": "per unit"
+      },
+      {
+        "name": "Wastafel Triliun Kecil 40 cm",
+        "unit": "per unit"
+      },
+      {
+        "name": "Tandon Air Teber",
+        "unit": "per unit (350 L, 650 L, 1.200 L, 2.200 L)"
+      },
+      {
+        "name": "Tandon Air Stainless",
+        "unit": "per unit (500 L, 1.000 L, 1.100 L)"
+      }
     ]
   },
   {
     "slug": "atap-rangka",
-    "name": "Atap & Rangka",
+    "name": "Atap, Rangka & Plafon",
     "tagline": "Pelindung utama dari terik dan hujan",
     "icon": "roof",
     "items": [
-      { "name": "Seng / atap metal", "unit": "per lembar" },
-      { "name": "Genteng", "unit": "per biji" },
-      { "name": "Rangka baja ringan", "unit": "per batang" }
+      {
+        "name": "Seng Gelombang Silver",
+        "unit": "per lembar (tebal 0,2 mm, 0,3 mm)"
+      },
+      {
+        "name": "Seng Gelombang Merah",
+        "unit": "per lembar (tebal 0,2 mm, 0,25 mm)"
+      },
+      {
+        "name": "Seng Gelombang Maroon",
+        "unit": "per lembar (tebal 0,2 mm)"
+      },
+      {
+        "name": "Seng Gelombang Biru",
+        "unit": "per lembar (tebal 0,2 mm, 0,25 mm)"
+      },
+      {
+        "name": "Seng Gelombang Hijau",
+        "unit": "per lembar (tebal 0,2 mm, 0,25 mm)"
+      },
+      {
+        "name": "Seng Gelombang Biru / Merah",
+        "unit": "per lembar (tebal 0,22 mm)"
+      },
+      {
+        "name": "Seng Gelombang Plastik",
+        "unit": "per lembar (0,6 m, 0,8 m, 1 m)"
+      },
+      {
+        "name": "Spandek",
+        "unit": "per lembar (0,25 x 5,8 m, 0,30 x 5,8 m)"
+      },
+      {
+        "name": "Genteng",
+        "unit": "per biji"
+      },
+      {
+        "name": "Baja Ringan Canal C 75 x 0,75",
+        "unit": "per batang"
+      },
+      {
+        "name": "Baja Ringan Reng 0,45 x 5,8 m",
+        "unit": "per batang"
+      },
+      {
+        "name": "Papan Gypsum",
+        "unit": "per lembar"
+      },
+      {
+        "name": "Hollow Gypsum",
+        "unit": "per batang (2x4, 4x4)"
+      }
     ]
   },
   {
@@ -53,8 +2494,146 @@
     "tagline": "Perlengkapan wajib tukang dan proyek Anda",
     "icon": "wrench",
     "items": [
-      { "name": "Perkakas tangan (palu, gergaji, dll.)", "unit": "per pcs" },
-      { "name": "Paku, sekrup & baut", "unit": "per kg / per pcs" }
+      {
+        "name": "Perkakas tangan (palu, gergaji, dll.)",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Sekrup & baut",
+        "unit": "per kg / per pcs"
+      },
+      {
+        "name": "Paku Biasa 5-15 cm",
+        "unit": "per kg"
+      },
+      {
+        "name": "Paku Biasa 2-4 cm",
+        "unit": "per kg"
+      },
+      {
+        "name": "Paku Seng",
+        "unit": "per kg"
+      },
+      {
+        "name": "Paku Genteng",
+        "unit": "per kg"
+      },
+      {
+        "name": "Paku Gypsum",
+        "unit": "per kg"
+      },
+      {
+        "name": "Paku 3 inci & 4 inci",
+        "unit": "per kg"
+      },
+      {
+        "name": "Kawat Bendrat",
+        "unit": "per kg / per roll"
+      },
+      {
+        "name": "Kawat Putih",
+        "unit": "per kg"
+      },
+      {
+        "name": "Kawat",
+        "unit": "per kg"
+      },
+      {
+        "name": "Kawat Las R8 2,6 mm",
+        "unit": "per kg"
+      },
+      {
+        "name": "Kawat Las R8 2,6 / 3,2 mm",
+        "unit": "per kg"
+      },
+      {
+        "name": "Kawat Las RD 460 (2,0 mm)",
+        "unit": "per kg"
+      },
+      {
+        "name": "Kawat Las Stainless (2,0 mm)",
+        "unit": "per kg"
+      },
+      {
+        "name": "Terpal Gajah (A3)",
+        "unit": "per lembar (2x3, 3x4, 4x4, 4x5, 4x6, 5x5, 5x6, 5x7, 6x6, 6x8, 7x8, 8x8, 8x10, 8x12, 10x12 meter)"
+      },
+      {
+        "name": "Terpal Naga (Ai)",
+        "unit": "per lembar (4x5, 5x6, 8x10, 8x12 meter)"
+      },
+      {
+        "name": "Terpal A8",
+        "unit": "per lembar (2x3, 3x4, 4x6 meter)"
+      },
+      {
+        "name": "Terpal Pelangi A12",
+        "unit": "per lembar (3x4, 4x6, 6x8 meter)"
+      },
+      {
+        "name": "Gerobak Orange (14,5 kg)",
+        "unit": "per unit"
+      },
+      {
+        "name": "Gerobak Merah (10 kg)",
+        "unit": "per unit"
+      },
+      {
+        "name": "Kain Majun Putih",
+        "unit": "per kg"
+      },
+      {
+        "name": "Kain Majun Warna",
+        "unit": "per kg"
+      }
+    ]
+  },
+  {
+    "slug": "gorden-aksesoris",
+    "name": "Gorden & Aksesoris",
+    "tagline": "Rel, stang, dan perlengkapan pemasangan gorden",
+    "icon": "wrench",
+    "items": [
+      {
+        "name": "Gorden Besi Garis",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Gorden Besi Lilir",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Gorden Besi Kristal Kecil",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Gorden Besi Kristal Jumbo",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Gorden Besi Coklat Polos Kecil / Marmer",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Gorden Besi Coklat Polos Jumbo",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Gorden Aluminium Kotak",
+        "unit": "per batang / per set"
+      },
+      {
+        "name": "Stang + Tutup Gorden Kecil",
+        "unit": "per set"
+      },
+      {
+        "name": "Stang + Tutup Gorden Jumbo",
+        "unit": "per set"
+      },
+      {
+        "name": "Kawat Gorden Alam",
+        "unit": "per pcs"
+      }
     ]
   },
   {
@@ -63,9 +2642,18 @@
     "tagline": "Instalasi listrik rumah dan bangunan",
     "icon": "bolt",
     "items": [
-      { "name": "Kabel listrik", "unit": "per meter / per roll" },
-      { "name": "Saklar & stop kontak", "unit": "per pcs" },
-      { "name": "Lampu", "unit": "per pcs" }
+      {
+        "name": "Kabel listrik",
+        "unit": "per meter / per roll"
+      },
+      {
+        "name": "Saklar & stop kontak",
+        "unit": "per pcs"
+      },
+      {
+        "name": "Lampu",
+        "unit": "per pcs"
+      }
     ]
   }
 ]
